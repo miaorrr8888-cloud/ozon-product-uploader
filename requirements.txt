@@ -1,0 +1,7 @@
+# Core dependencies (required to run upload.py / tests / the GitHub Action)
+requests>=2.28
+Pillow>=9.0
+
+# Optional — only needed for LIVE 1688 (detail.1688.com) scraping via Playwright CDP.
+# The action and the default JSON-based flow do NOT require this.
+# playwright>=1.40

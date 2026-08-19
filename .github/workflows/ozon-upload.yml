@@ -1,0 +1,46 @@
+name: Upload product to Ozon
+
+on:
+  workflow_dispatch:
+    inputs:
+      product_json:
+        description: 'Path to the product JSON file in the repo'
+        required: false
+        default: 'data/input/sample_single_sku.json'
+      live:
+        description: 'Perform a REAL upload to Ozon (requires secrets below)'
+        required: false
+        default: false
+        type: boolean
+      process_images:
+        description: 'Enable local image processing'
+        required: false
+        default: false
+        type: boolean
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # The action lives at the repo root (action.yml + Dockerfile).
+      # Dry-run works with no secrets; set live=true + provide secrets for a real upload.
+      - name: Run Ozon Product Uploader
+        uses: ./
+        with:
+          product_json: ${{ github.event.inputs.product_json }}
+          live: ${{ github.event.inputs.live }}
+          process_images: ${{ github.event.inputs.process_images }}
+        env:
+          OZON_CLIENT_ID: ${{ secrets.OZON_CLIENT_ID }}
+          OZON_API_KEY: ${{ secrets.OZON_API_KEY }}
+          OZON_WAREHOUSE_ID: ${{ secrets.OZON_WAREHOUSE_ID }}
+
+      - name: Upload result artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ozon-result
+          path: output/result.json

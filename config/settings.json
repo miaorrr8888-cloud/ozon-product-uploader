@@ -1,0 +1,26 @@
+{
+  "mode": "mock",
+  "base_url": "https://api-seller.ozon.ru",
+  "client_id": "",
+  "api_key": "",
+  "default_currency": "RUB",
+  "default_warehouse_id": "",
+  "language": "RU",
+  "timeout_seconds": 30,
+  "retry": {
+    "max_attempts": 3,
+    "backoff_seconds": 2
+  },
+  "task_poll": {
+    "interval_seconds": 5,
+    "max_polls": 60
+  },
+  "pricing_file": "config/pricing.json",
+  "category_mapping_file": "config/category_mapping.json",
+  "image": {
+    "min_width": 900,
+    "min_height": 900,
+    "max_count": 15,
+    "allowed_ext": [".jpg", ".jpeg", ".png"]
+  }
+}

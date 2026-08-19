@@ -1,0 +1,29 @@
+name: 'Ozon Product Uploader'
+description: 'Upload products to the Ozon seller account via the official Ozon Seller API. Accepts a collected product JSON (e.g. from 1688) and runs the full mapping → product/import → status pipeline. Supports dry-run (no network) and live (real upload) modes.'
+author: 'miaorrr8888-cloud'
+branding:
+  icon: 'upload-cloud'
+  color: 'blue'
+inputs:
+  product_json:
+    description: 'Path to the product JSON file (collected 1688/JSON) to upload.'
+    required: false
+    default: 'data/input/sample_single_sku.json'
+  live:
+    description: 'Set to "true" to perform a REAL upload to Ozon. Requires OZON_CLIENT_ID and OZON_API_KEY. Default "false" = dry-run (no API call, no product created).'
+    required: false
+    default: 'false'
+  process_images:
+    description: 'Set to "true" to enable local image processing (download / white-background / center).'
+    required: false
+    default: 'false'
+  result_path:
+    description: 'Path where the action writes the result JSON.'
+    required: false
+    default: 'output/result.json'
+outputs:
+  result_path:
+    description: 'Path to the result JSON produced by the action.'
+runs:
+  using: 'docker'
+  image: 'Dockerfile'

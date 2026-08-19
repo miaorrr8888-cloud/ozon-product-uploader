@@ -1,0 +1,31 @@
+{
+  "source_url": "https://detail.1688.com/offer/sample-multi-sku-002.html",
+  "source_product_id": "sample-multi-sku-002",
+  "title": "纯棉圆领T恤 多色可选 现货批发",
+  "description": "100%纯棉圆领T恤，多色多码可选，柔软舒适。",
+  "brand": "",
+  "category": "T恤",
+  "images": [
+    "https://example.com/img/polo-main.jpg",
+    "https://example.com/img/polo-2.jpg",
+    "https://example.com/img/polo-3.jpg"
+  ],
+  "main_image": "https://example.com/img/polo-main.jpg",
+  "attributes": {
+    "材质": "棉"
+  },
+  "sku_list": [
+    {"seller_sku": "POLO-BLACK-S", "color": "黑色", "size": "S", "price": 990, "stock": 30,
+     "image_url": "https://example.com/img/polo-black-s.jpg"},
+    {"seller_sku": "POLO-BLACK-M", "color": "黑色", "size": "M", "price": 990, "stock": 30,
+     "image_url": "https://example.com/img/polo-black-m.jpg"},
+    {"seller_sku": "POLO-WHITE-M", "color": "白色", "size": "M", "price": 990, "stock": 30,
+     "image_url": "https://example.com/img/polo-white-m.jpg"},
+    {"seller_sku": "POLO-RED-L", "color": "红色", "size": "L", "price": 990, "stock": 30,
+     "image_url": "https://example.com/img/polo-red-l.jpg"}
+  ],
+  "purchase_price": 28,
+  "stock": 120,
+  "weight_g": 210,
+  "barcode": ""
+}

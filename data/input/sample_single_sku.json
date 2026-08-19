@@ -1,0 +1,31 @@
+{
+  "source_url": "https://detail.1688.com/offer/sample-single-sku-001.html",
+  "source_product_id": "sample-single-sku-001",
+  "title": "厂家直销 纯棉白色T恤 现货批发 包邮",
+  "description": "100%纯棉短袖T恤，柔软透气，适合日常穿着。",
+  "brand": "",
+  "category": "T恤",
+  "images": [
+    "https://example.com/img/t-shirt-main.jpg",
+    "https://example.com/img/t-shirt-2.jpg"
+  ],
+  "main_image": "https://example.com/img/t-shirt-main.jpg",
+  "attributes": {
+    "颜色": "白色",
+    "材质": "棉"
+  },
+  "sku_list": [
+    {
+      "seller_sku": "TSHIRT-WHITE-S",
+      "color": "白色",
+      "size": "S",
+      "price": 890,
+      "stock": 50,
+      "image_url": "https://example.com/img/t-shirt-white-s.jpg"
+    }
+  ],
+  "purchase_price": 25,
+  "stock": 50,
+  "weight_g": 200,
+  "barcode": ""
+}

@@ -1,0 +1,29 @@
+# ---- Secrets / credentials (NEVER commit) ----
+config/.credentials.json
+config/settings.backup.*.json
+.env
+.env.*
+!.env.example
+
+# ---- Generated artifacts / local run data ----
+OZON_*.md
+logs/
+output/
+data/output/
+data/processed/
+__pycache__/
+*.pyc
+*.log
+
+# ---- Python / venv ----
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# ---- Misc ----
+.DS_Store
+node_modules/
+.idea/
+.vscode/

@@ -1,0 +1,16 @@
+{
+  "currency": "RUB",
+  "target_currency": "CNY",
+  "cost_items": {
+    "purchase_price_cny": 0,
+    "domestic_shipping_cny": 5,
+    "packaging_cny": 2,
+    "international_shipping_cny": 15
+  },
+  "fx_rate_cny_to_rub": 12.5,
+  "platform_fee_percent": 15.0,
+  "target_margin_percent": 30.0,
+  "min_listing_price": 1.0,
+  "min_price_ratio": 0.6,
+  "old_price_ratio": 1.15
+}

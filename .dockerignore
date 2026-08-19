@@ -1,0 +1,14 @@
+config/.credentials.json
+config/*.credentials*.json
+.env
+.env.*
+.git
+.gitignore
+__pycache__/
+*.pyc
+*.log
+OZON_*.md
+output/
+data/output/
+data/processed/
+config/settings.backup.*.json

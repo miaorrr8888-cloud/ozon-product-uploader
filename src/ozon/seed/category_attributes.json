@@ -1,0 +1,14 @@
+{
+  "result": [
+    {"id": 85, "name": "Бренд", "is_required": true, "is_collection": false,
+     "dictionary_id": 126745800, "description": "品牌"},
+    {"id": 8229, "name": "Тип", "is_required": true, "is_collection": false,
+     "dictionary_id": 0, "description": "类型"},
+    {"id": 10096, "name": "Цвет", "is_required": true, "is_collection": true,
+     "dictionary_id": 126745900, "description": "颜色"},
+    {"id": 4191, "name": "Аннотация", "is_required": false, "is_collection": false,
+     "dictionary_id": 0, "description": "商品简介"},
+    {"id": 22390, "name": "Модель", "is_required": false, "is_collection": false,
+     "dictionary_id": 0, "description": "型号"}
+  ]
+}

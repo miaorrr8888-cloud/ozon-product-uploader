@@ -1,0 +1,65 @@
+{
+  "_comment": "已知 1688→Ozon 类目映射缓存。key 为 1688 thirdCategoryId 或标题关键词。externalCategoryId = 'description_category_id,type_id' 逗号分隔两值。带 _unverified 的类目为占位ID，真实上传前须通过 /v1/description-category/tree 核实。",
+  "mappings": [
+    {
+      "key": "T恤",
+      "keywords": ["T恤", "短袖T恤", "T-shirt", "футболка"],
+      "category_name": "Футболки",
+      "_temporary": "该 product/test 复用了账号已有商品 001 的合法类目(200001483,971445087)以打通真实上传闭环；生产环境需改为 T恤 真实服饰类目 type_id",
+      "externalCategoryId": "200001483,971445087"
+    },
+    {
+      "key": "鞋",
+      "keywords": ["鞋", "鞋子", "Обувь", "shoes"],
+      "category_name": "Обувь (鞋)",
+      "_unverified": true,
+      "_note": "占位类目ID，真实上传前须用 /v1/description-category/tree 核实 Оборувь/Обувь 的真实 description_category_id,type_id",
+      "externalCategoryId": "170280149,170280150"
+    },
+    {
+      "key": "拖鞋",
+      "keywords": ["拖鞋", "人字拖", "凉拖", "slippers", "шлепанцы"],
+      "category_name": "Шлепанцы",
+      "verified": true,
+      "_note": "已通过 /v1/description-category/tree 核实：description_category_id=15621048, type_id=91277 (Шлепанцы)",
+      "externalCategoryId": "15621048,91277"
+    },
+    {
+      "key": "凉鞋",
+      "keywords": ["凉鞋", "沙滩鞋", "sandals", "сандалии"],
+      "category_name": "Сандалии (凉鞋)",
+      "_unverified": true,
+      "_note": "占位类目ID，真实上传前须用 /v1/description-category/tree 核实 Сандалии 的真实 description_category_id,type_id",
+      "externalCategoryId": "170280149,170280152"
+    },
+    {
+      "key": "女鞋",
+      "keywords": ["女鞋", "女式鞋", "женская обувь", "women shoes"],
+      "category_name": "Женская обувь (女鞋)",
+      "_unverified": true,
+      "_note": "占位类目ID，真实上传前须用 /v1/description-category/tree 核实 Женская обувь 的真实 description_category_id,type_id",
+      "externalCategoryId": "170280149,170280153"
+    },
+    {
+      "key": "男鞋",
+      "keywords": ["男鞋", "男式鞋", "мужская обувь", "men shoes"],
+      "category_name": "Мужская обувь (男鞋)",
+      "_unverified": true,
+      "_note": "占位类目ID，真实上传前须用 /v1/description-category/tree 核实 Мужская обувь 的真实 description_category_id,type_id",
+      "externalCategoryId": "170280149,170280154"
+    },
+    {
+      "key": "运动鞋",
+      "keywords": ["运动鞋", "跑鞋", "sneakers", "кроссовки"],
+      "category_name": "Кроссовки (运动鞋)",
+      "_unverified": true,
+      "_note": "占位类目ID，真实上传前须用 /v1/description-category/tree 核实 Кроссовки 的真实 description_category_id,type_id",
+      "externalCategoryId": "170280149,170280155"
+    }
+  ],
+  "fallback": {
+    "description_category_id": "",
+    "type_id": "",
+    "confidence": "LOW"
+  }
+}

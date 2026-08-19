@@ -1,0 +1,25 @@
+{
+  "result": [
+    {
+      "description_category_id": 17028922,
+      "type_id": 91565,
+      "category_name": "Зонты",
+      "children": [],
+      "leaf": true
+    },
+    {
+      "description_category_id": 17028923,
+      "type_id": 91566,
+      "category_name": "Браслеты",
+      "children": [],
+      "leaf": true
+    },
+    {
+      "description_category_id": 17028924,
+      "type_id": 91567,
+      "category_name": "Футболки",
+      "children": [],
+      "leaf": true
+    }
+  ]
+}
